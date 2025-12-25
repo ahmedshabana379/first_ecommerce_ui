@@ -6,12 +6,16 @@ class SplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+
       backgroundColor: Colors.white,
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          Image.asset("assets/images/—Pngtree—cart trolley logo letter ls_5444488 1.png")
+          Padding(
+            padding: const EdgeInsets.only(top: 81),
+            child: Image.asset("assets/images/—Pngtree—cart trolley logo letter ls_5444488 1.png",width: 320,),
+          )
         ],
       ),
     );
