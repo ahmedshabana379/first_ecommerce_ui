@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:store_app/features/login/signin_screen.dart';
+import 'package:store_app/features/signup/signup_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -16,7 +18,7 @@ class WelcomeScreen extends StatelessWidget {
             SizedBox(height: 50,),
             Padding(
               padding: const EdgeInsets.only(bottom: 23),
-              child: Image.asset("assets/images/Illustration.png"),
+              child: Image.asset("assets/images/Illustration (1).png"),
             ),
             Center(
               child: Text(
@@ -37,9 +39,13 @@ class WelcomeScreen extends StatelessWidget {
                 fontWeight: FontWeight.w400,
               ),),
             ),SizedBox(height: 30,),
-             ElevatedButton(onPressed: (){}, child: Text("Sign up",style: TextStyle(color: Colors.white,) ),style: ElevatedButton.styleFrom(backgroundColor: Color(0xffFF5E00),))
+             ElevatedButton(onPressed: (){
+               Navigator.push(context, MaterialPageRoute(builder: (context)=>SignUpScreen()));
+             },style: ElevatedButton.styleFrom(backgroundColor: Color(0xffFF5E00),), child: Text("Sign up",style: TextStyle(color: Colors.white,) ))
             ,
-          SizedBox(height: 10,),ElevatedButton(onPressed: (){}, child: Text("Sign in",style: TextStyle(color: Color(0xffFF5E00)),),style: ElevatedButton.styleFrom(backgroundColor: Colors.white,side: BorderSide(color: Color(0xffFF5E00))),)
+          SizedBox(height: 10,),ElevatedButton(onPressed: (){
+              Navigator.push(context, MaterialPageRoute(builder: (context)=>SignInScreen()));
+            },style: ElevatedButton.styleFrom(backgroundColor: Colors.white,side: BorderSide(color: Color(0xffFF5E00))), child: Text("Sign in",style: TextStyle(color: Color(0xffFF5E00)),),)
           ],
         ),
       ),
